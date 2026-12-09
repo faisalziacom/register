@@ -48,7 +48,13 @@ jobs:
       - name: Build the Windows installer
         # electron-builder, Windows x64, NSIS installer + portable exe.
         # Output goes to dist/ (see package.json "build.directories.output").
-        run: npm run dist
+        # --publish=never is essential: electron-builder's default is to
+        # try publishing to GitHub Releases, which fails with
+        # "GitHub Personal Access Token is not set ... GH_TOKEN" and
+        # exit code 1 even though both .exe files were built. This job
+        # must only upload the .exe files as an artifact (next steps);
+        # only the separate `release` job (on a v* tag) publishes.
+        run: npm run dist -- --publish=never
 
       - name: List the built files
         shell: bash
