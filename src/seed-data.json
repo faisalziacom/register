@@ -1,0 +1,875 @@
+{
+  "classes": [
+    {
+      "classKey": "BS CS 1st Morning",
+      "department": "CS",
+      "session": "2026-30",
+      "shift": "Morning",
+      "classStatus": "Active",
+      "status": "draft",
+      "effectiveFrom": "2026-12-07",
+      "liveVersionId": null,
+      "publishedVersionNo": null
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "department": "CS",
+      "session": "2025-29",
+      "shift": "Morning",
+      "classStatus": "Active",
+      "status": "draft",
+      "effectiveFrom": "2026-12-07",
+      "liveVersionId": null,
+      "publishedVersionNo": null
+    },
+    {
+      "classKey": "BS CS 5th Morning",
+      "department": "CS",
+      "session": "2024-28",
+      "shift": "Morning",
+      "classStatus": "Active",
+      "status": "draft",
+      "effectiveFrom": "2026-12-07",
+      "liveVersionId": null,
+      "publishedVersionNo": null
+    },
+    {
+      "classKey": "BS CS 6th Morning",
+      "department": "CS",
+      "session": "2023-27",
+      "shift": "Morning",
+      "classStatus": "Active",
+      "status": "draft",
+      "effectiveFrom": "2026-12-07",
+      "liveVersionId": null,
+      "publishedVersionNo": null
+    },
+    {
+      "classKey": "BS CS 7th Morning",
+      "department": "CS",
+      "session": "2022-26",
+      "shift": "Morning",
+      "classStatus": "Active",
+      "status": "draft",
+      "effectiveFrom": "2026-12-07",
+      "liveVersionId": null,
+      "publishedVersionNo": null
+    },
+    {
+      "classKey": "BS CS 8th Morning",
+      "department": "CS",
+      "session": "2021-25",
+      "shift": "Morning",
+      "classStatus": "Active",
+      "status": "draft",
+      "effectiveFrom": "2026-12-07",
+      "liveVersionId": null,
+      "publishedVersionNo": null
+    }
+  ],
+  "cells": [
+    {
+      "classKey": "BS CS 1st Morning",
+      "day": "Mon",
+      "periodIndex": 2,
+      "subject": "Functional English",
+      "teacher": "Dr. Zahid Farooq",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 1st Morning",
+      "day": "Tue",
+      "periodIndex": 2,
+      "subject": "Functional English",
+      "teacher": "Dr. Zahid Farooq",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 1st Morning",
+      "day": "Wed",
+      "periodIndex": 2,
+      "subject": "Functional English",
+      "teacher": "Dr. Zahid Farooq",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 1st Morning",
+      "day": "Mon",
+      "periodIndex": 3,
+      "subject": "DLD",
+      "teacher": "Dr. Kashif Hameed",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 1st Morning",
+      "day": "Tue",
+      "periodIndex": 3,
+      "subject": "DLD",
+      "teacher": "Dr. Kashif Hameed",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 1st Morning",
+      "day": "Wed",
+      "periodIndex": 3,
+      "subject": "DLD",
+      "teacher": "Dr. Kashif Hameed",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 1st Morning",
+      "day": "Mon",
+      "periodIndex": 4,
+      "subject": "Social Science",
+      "teacher": "Mr. Asim",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 1st Morning",
+      "day": "Tue",
+      "periodIndex": 4,
+      "subject": "Social Science",
+      "teacher": "Mr. Asim",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 1st Morning",
+      "day": "Wed",
+      "periodIndex": 4,
+      "subject": "Social Science",
+      "teacher": "Mr. Asim",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 1st Morning",
+      "day": "Mon",
+      "periodIndex": 5,
+      "subject": "Arts & Humanities",
+      "teacher": "Miss Ayesha Khan",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 1st Morning",
+      "day": "Tue",
+      "periodIndex": 5,
+      "subject": "Arts & Humanities",
+      "teacher": "Miss Ayesha Khan",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 1st Morning",
+      "day": "Wed",
+      "periodIndex": 5,
+      "subject": "Arts & Humanities",
+      "teacher": "Miss Ayesha Khan",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 1st Morning",
+      "day": "Thu",
+      "periodIndex": 3,
+      "subject": "Natural Science",
+      "teacher": "Miss Wania",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 1st Morning",
+      "day": "Fri",
+      "periodIndex": 3,
+      "subject": "Natural Science",
+      "teacher": "Miss Wania",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 1st Morning",
+      "day": "Sat",
+      "periodIndex": 3,
+      "subject": "Natural Science",
+      "teacher": "Miss Wania",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 1st Morning",
+      "day": "Thu",
+      "periodIndex": 4,
+      "subject": "Prog Fundamentals",
+      "teacher": "Mr. Faisal Zia",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 1st Morning",
+      "day": "Fri",
+      "periodIndex": 4,
+      "subject": "Prog Fundamentals",
+      "teacher": "Mr. Faisal Zia",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 1st Morning",
+      "day": "Sat",
+      "periodIndex": 4,
+      "subject": "Prog Fundamentals",
+      "teacher": "Mr. Faisal Zia",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Mon",
+      "periodIndex": 1,
+      "subject": "DS",
+      "teacher": "Miss Shazia",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Tue",
+      "periodIndex": 1,
+      "subject": "DS",
+      "teacher": "Miss Shazia",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Wed",
+      "periodIndex": 1,
+      "subject": "DS",
+      "teacher": "Miss Shazia",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Mon",
+      "periodIndex": 2,
+      "subject": "AI",
+      "teacher": "Dr. Hina Asmat",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Tue",
+      "periodIndex": 2,
+      "subject": "AI",
+      "teacher": "Dr. Hina Asmat",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Wed",
+      "periodIndex": 2,
+      "subject": "AI",
+      "teacher": "Dr. Hina Asmat",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Mon",
+      "periodIndex": 3,
+      "subject": "Comp N/W",
+      "teacher": "Dr. Jawad",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Tue",
+      "periodIndex": 3,
+      "subject": "Comp N/W",
+      "teacher": "Dr. Jawad",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Wed",
+      "periodIndex": 3,
+      "subject": "Comp N/W",
+      "teacher": "Dr. Jawad",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Mon",
+      "periodIndex": 4,
+      "subject": "Civics",
+      "teacher": "Mr. Farhan Niazi",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Tue",
+      "periodIndex": 4,
+      "subject": "Civics",
+      "teacher": "Mr. Farhan Niazi",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Wed",
+      "periodIndex": 4,
+      "subject": "Civics",
+      "teacher": "Mr. Farhan Niazi",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Thu",
+      "periodIndex": 2,
+      "subject": "Quantitative Reasoning-II",
+      "teacher": "Dr. Zahid Akhtar",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Fri",
+      "periodIndex": 2,
+      "subject": "Quantitative Reasoning-II",
+      "teacher": "Dr. Zahid Akhtar",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Sat",
+      "periodIndex": 2,
+      "subject": "Quantitative Reasoning-II",
+      "teacher": "Dr. Zahid Akhtar",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Thu",
+      "periodIndex": 3,
+      "subject": "Pak Studies",
+      "teacher": "Mr. Khalid Awan",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Fri",
+      "periodIndex": 3,
+      "subject": "Pak Studies",
+      "teacher": "Mr. Khalid Awan",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Sat",
+      "periodIndex": 3,
+      "subject": "Pak Studies",
+      "teacher": "Mr. Khalid Awan",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Thu",
+      "periodIndex": 4,
+      "subject": "Fehm ul Quran",
+      "teacher": "Dr. M. Akbar",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Fri",
+      "periodIndex": 4,
+      "subject": "Fehm ul Quran",
+      "teacher": "Dr. M. Akbar",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 3rd Morning",
+      "day": "Sat",
+      "periodIndex": 4,
+      "subject": "Fehm ul Quran",
+      "teacher": "Dr. M. Akbar",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 5th Morning",
+      "day": "Mon",
+      "periodIndex": 2,
+      "subject": "Operating Sys",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 5th Morning",
+      "day": "Tue",
+      "periodIndex": 2,
+      "subject": "Operating Sys",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 5th Morning",
+      "day": "Wed",
+      "periodIndex": 2,
+      "subject": "Operating Sys",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 5th Morning",
+      "day": "Mon",
+      "periodIndex": 3,
+      "subject": "Web System",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 5th Morning",
+      "day": "Tue",
+      "periodIndex": 3,
+      "subject": "Web System",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 5th Morning",
+      "day": "Wed",
+      "periodIndex": 3,
+      "subject": "Web System",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 5th Morning",
+      "day": "Mon",
+      "periodIndex": 4,
+      "subject": "Mob app Dev",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 5th Morning",
+      "day": "Tue",
+      "periodIndex": 4,
+      "subject": "Mob app Dev",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 5th Morning",
+      "day": "Wed",
+      "periodIndex": 4,
+      "subject": "Mob app Dev",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 5th Morning",
+      "day": "Thu",
+      "periodIndex": 2,
+      "subject": "HCI",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 5th Morning",
+      "day": "Fri",
+      "periodIndex": 2,
+      "subject": "HCI",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 5th Morning",
+      "day": "Sat",
+      "periodIndex": 2,
+      "subject": "HCI",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 5th Morning",
+      "day": "Thu",
+      "periodIndex": 3,
+      "subject": "Applied Physics",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 5th Morning",
+      "day": "Fri",
+      "periodIndex": 3,
+      "subject": "Applied Physics",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 5th Morning",
+      "day": "Sat",
+      "periodIndex": 3,
+      "subject": "Applied Physics",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 5th Morning",
+      "day": "Thu",
+      "periodIndex": 4,
+      "subject": "Info Security",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 5th Morning",
+      "day": "Fri",
+      "periodIndex": 4,
+      "subject": "Info Security",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 5th Morning",
+      "day": "Sat",
+      "periodIndex": 4,
+      "subject": "Info Security",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 6th Morning",
+      "day": "Mon",
+      "periodIndex": 2,
+      "subject": "Artificial Intelligence",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 6th Morning",
+      "day": "Tue",
+      "periodIndex": 2,
+      "subject": "Artificial Intelligence",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 6th Morning",
+      "day": "Wed",
+      "periodIndex": 2,
+      "subject": "Artificial Intelligence",
+      "teacher": "",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 6th Morning",
+      "day": "Mon",
+      "periodIndex": 3,
+      "subject": "Data Science",
+      "teacher": "Miss Hoorulain",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 6th Morning",
+      "day": "Tue",
+      "periodIndex": 3,
+      "subject": "Data Science",
+      "teacher": "Miss Hoorulain",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 6th Morning",
+      "day": "Wed",
+      "periodIndex": 3,
+      "subject": "Data Science",
+      "teacher": "Miss Hoorulain",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 6th Morning",
+      "day": "Mon",
+      "periodIndex": 4,
+      "subject": "Web Technology",
+      "teacher": "Mr. Faisal Zia",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 6th Morning",
+      "day": "Tue",
+      "periodIndex": 4,
+      "subject": "Web Technology",
+      "teacher": "Mr. Faisal Zia",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 6th Morning",
+      "day": "Wed",
+      "periodIndex": 4,
+      "subject": "Web Technology",
+      "teacher": "Mr. Faisal Zia",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 6th Morning",
+      "day": "Thu",
+      "periodIndex": 1,
+      "subject": "IOT",
+      "teacher": "Miss Ayesha Hameed",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 6th Morning",
+      "day": "Fri",
+      "periodIndex": 1,
+      "subject": "IOT",
+      "teacher": "Miss Ayesha Hameed",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 6th Morning",
+      "day": "Sat",
+      "periodIndex": 1,
+      "subject": "IOT",
+      "teacher": "Miss Ayesha Hameed",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 6th Morning",
+      "day": "Thu",
+      "periodIndex": 2,
+      "subject": "Analysis of Algo",
+      "teacher": "Miss Hoorulain",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 6th Morning",
+      "day": "Fri",
+      "periodIndex": 2,
+      "subject": "Analysis of Algo",
+      "teacher": "Miss Hoorulain",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 6th Morning",
+      "day": "Sat",
+      "periodIndex": 2,
+      "subject": "Analysis of Algo",
+      "teacher": "Miss Hoorulain",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 6th Morning",
+      "day": "Thu",
+      "periodIndex": 3,
+      "subject": "Compiler Construction",
+      "teacher": "Dr. Jawad",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 6th Morning",
+      "day": "Fri",
+      "periodIndex": 3,
+      "subject": "Compiler Construction",
+      "teacher": "Dr. Jawad",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 6th Morning",
+      "day": "Sat",
+      "periodIndex": 3,
+      "subject": "Compiler Construction",
+      "teacher": "Dr. Jawad",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 7th Morning",
+      "day": "Mon",
+      "periodIndex": 5,
+      "subject": "Project",
+      "teacher": "Dr. Asghar",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 7th Morning",
+      "day": "Tue",
+      "periodIndex": 5,
+      "subject": "Project",
+      "teacher": "Dr. Asghar",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 7th Morning",
+      "day": "Wed",
+      "periodIndex": 5,
+      "subject": "Project",
+      "teacher": "Dr. Asghar",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 7th Morning",
+      "day": "Thu",
+      "periodIndex": 2,
+      "subject": "Machine Learning",
+      "teacher": "Dr. Asghar",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 7th Morning",
+      "day": "Fri",
+      "periodIndex": 2,
+      "subject": "Machine Learning",
+      "teacher": "Dr. Asghar",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 7th Morning",
+      "day": "Sat",
+      "periodIndex": 2,
+      "subject": "Machine Learning",
+      "teacher": "Dr. Asghar",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 7th Morning",
+      "day": "Thu",
+      "periodIndex": 3,
+      "subject": "OOSE",
+      "teacher": "Dr. Hina Asmat",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 7th Morning",
+      "day": "Fri",
+      "periodIndex": 3,
+      "subject": "OOSE",
+      "teacher": "Dr. Hina Asmat",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 7th Morning",
+      "day": "Sat",
+      "periodIndex": 3,
+      "subject": "OOSE",
+      "teacher": "Dr. Hina Asmat",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 7th Morning",
+      "day": "Thu",
+      "periodIndex": 4,
+      "subject": "Data Mining & WH",
+      "teacher": "Dr. Jawad",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 7th Morning",
+      "day": "Fri",
+      "periodIndex": 4,
+      "subject": "Data Mining & WH",
+      "teacher": "Dr. Jawad",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 7th Morning",
+      "day": "Sat",
+      "periodIndex": 4,
+      "subject": "Data Mining & WH",
+      "teacher": "Dr. Jawad",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 7th Morning",
+      "day": "Thu",
+      "periodIndex": 5,
+      "subject": "IT Proj Mng",
+      "teacher": "Mr. Faisal Zia",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 7th Morning",
+      "day": "Fri",
+      "periodIndex": 5,
+      "subject": "IT Proj Mng",
+      "teacher": "Mr. Faisal Zia",
+      "level": "BS"
+    },
+    {
+      "classKey": "BS CS 7th Morning",
+      "day": "Sat",
+      "periodIndex": 5,
+      "subject": "IT Proj Mng",
+      "teacher": "Mr. Faisal Zia",
+      "level": "BS"
+    }
+  ],
+  "teachers": [
+    "Dr. Asghar",
+    "Dr. Hina Asmat",
+    "Dr. Jawad",
+    "Dr. Kashif Hameed",
+    "Dr. M. Akbar",
+    "Dr. Zahid Akhtar",
+    "Dr. Zahid Farooq",
+    "Miss Ayesha Hameed",
+    "Miss Ayesha Khan",
+    "Miss Hoorulain",
+    "Miss Shazia",
+    "Miss Wania",
+    "Mr. Asim",
+    "Mr. Faisal Zia",
+    "Mr. Farhan Niazi",
+    "Mr. Khalid Awan"
+  ],
+  "subjects": [
+    "AI",
+    "Analysis of Algo",
+    "Applied Physics",
+    "Artificial Intelligence",
+    "Arts & Humanities",
+    "Civics",
+    "Comp N/W",
+    "Compiler Construction",
+    "DLD",
+    "DS",
+    "Data Mining & WH",
+    "Data Science",
+    "Fehm ul Quran",
+    "Functional English",
+    "HCI",
+    "IOT",
+    "IT Proj Mng",
+    "Info Security",
+    "Machine Learning",
+    "Mob app Dev",
+    "Natural Science",
+    "OOSE",
+    "Operating Sys",
+    "Pak Studies",
+    "Prog Fundamentals",
+    "Project",
+    "Quantitative Reasoning-II",
+    "Social Science",
+    "Web System",
+    "Web Technology"
+  ],
+  "timings": {
+    "season": "winter",
+    "summer": {
+      "start": "08:30",
+      "minutes": 45,
+      "lectures": 6
+    },
+    "winter": {
+      "start": "08:30",
+      "minutes": 45,
+      "lectures": 6
+    },
+    "friday": {
+      "start": "08:30",
+      "minutes": 30,
+      "lectures": 6
+    }
+  },
+  "workloadBS": 1.5,
+  "workloadOther": 1,
+  "minorSubjects": [
+    "Applied Physics",
+    "Arabic",
+    "Arts & Humanities",
+    "Civics",
+    "Social Science",
+    "Natural Science",
+    "Pak Studies",
+    "Fehm ul Quran",
+    "Quantitative Reasoning-II",
+    "Functional English"
+  ],
+  "source": "BSCS_Mor_07-12-26.xlsx, Time Table (BSCS Morning-Program) 7th December 2026"
+}
