@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com; style-src 'self' 'unsafe-inline'; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com https://firestore.googleapis.com https://www.gstatic.com; img-src 'self' data:;">
+<title>College Timetable — Govt. S.E. College, Bahawalpur</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <strong>College Timetable</strong>
+    <span>Govt. S.E. College, Bahawalpur — Dept. of Computer Science &amp; IT</span>
+  </div>
+  <div class="top-actions">
+    <span id="syncStatus" class="sync offline" title="Firebase status">● Working offline — Firebase not connected</span>
+    <span id="saveStatus" class="save-status">Saved</span>
+    <button id="publishBtn" class="btn primary" type="button">Publish timetable</button>
+  </div>
+</header>
+
+<nav class="toolbar" aria-label="Timetable controls">
+  <div class="dept-toggle" role="group" aria-label="Department">
+    <button id="deptCS" type="button" class="dept-btn">CS</button>
+    <button id="deptIT" type="button" class="dept-btn active">IT</button>
+  </div>
+  <div class="view-tabs" role="group" aria-label="View">
+    <button data-view="board" type="button" class="view-btn active">Class board</button>
+    <button data-view="teacher-board" type="button" class="view-btn">Teacher board</button>
+    <button data-view="teacher-sheet" type="button" class="view-btn">Teacher sheet</button>
+    <button data-view="versions" type="button" class="view-btn">Versions &amp; History</button>
+  </div>
+  <div class="board-filter">
+    <label><input type="radio" name="classFilter" value="active" checked> Active classes</label>
+    <label><input type="radio" name="classFilter" value="completed"> Completed classes</label>
+  </div>
+  <div class="toolbar-right">
+    <button id="importBtn" type="button" class="btn">Import from Excel…</button>
+    <button id="checksBtn" type="button" class="btn">Checks <span id="checksCount" class="badge">0</span></button>
+    <button id="workloadBtn" type="button" class="btn">Workload</button>
+    <button id="settingsBtn" type="button" class="btn">Settings</button>
+    <button id="addClassBtn" type="button" class="btn">+ Add a class</button>
+    <button id="printBtn" type="button" class="btn">Print</button>
+  </div>
+</nav>
+
+<div id="boardMeta" class="board-meta"></div>
+<div id="draftBanner" class="banner hidden"></div>
+
+<main id="main">
+  <section id="view-board" class="view">
+    <div class="lecture-header" id="lectureHeader"></div>
+    <div id="classBoard" class="class-board"></div>
+  </section>
+
+  <section id="view-teacher-board" class="view hidden">
+    <div class="panel">
+      <label>Teacher
+        <select id="teacherBoardSelect"></select>
+      </label>
+      <span id="teacherBoardLoad" class="muted"></span>
+    </div>
+    <div id="teacherBoard" class="teacher-board"></div>
+  </section>
+
+  <section id="view-teacher-sheet" class="view hidden">
+    <div class="panel">
+      <p class="muted">BS lectures come from the timetable and are read-only. In an <strong>empty box</strong>, click to choose
+      <strong>1st Year</strong>, <strong>2nd Year</strong> or <strong>DIT</strong> (DIT also needs a subject). The lecture runs all 6 days,
+      so the other 3-day block at the same lecture time fills automatically. An optional Section can be added.</p>
+      <label>Teachers on the sheet
+        <button id="chooseTeachersBtn" type="button" class="btn small">Choose teachers</button>
+        <span id="teacherSheetCount" class="muted"></span>
+      </label>
+      <div id="teacherPicker" class="teacher-picker hidden"></div>
+    </div>
+    <div id="teacherSheet" class="teacher-sheet"></div>
+  </section>
+
+  <section id="view-versions" class="view hidden">
+    <div class="panel">
+      <h2>Versions &amp; History</h2>
+      <p class="muted">Published versions stay in History permanently. Restoring a version creates a new draft — nothing goes live silently.</p>
+      <div id="versionsList" class="versions-list"></div>
+    </div>
+  </section>
+</main>
+
+<aside id="drawer" class="drawer hidden" aria-label="Side panel">
+  <div class="drawer-head">
+    <h2 id="drawerTitle">Panel</h2>
+    <button id="drawerClose" type="button" class="btn small" aria-label="Close panel">✕</button>
+  </div>
+  <div id="drawerBody" class="drawer-body"></div>
+</aside>
+
+<!-- Publish confirmation -->
+<div id="publishModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="publishTitle">
+  <div class="modal-card">
+    <h2 id="publishTitle">Publish timetable</h2>
+    <div id="publishSummary"></div>
+    <label>Valid from <input id="publishValidFrom" type="date"></label>
+    <label class="check"><input id="publishNotify" type="checkbox"> Notify the department's teachers</label>
+    <div class="modal-actions">
+      <button id="publishCancel" type="button" class="btn">Cancel</button>
+      <button id="publishConfirm" type="button" class="btn primary">Publish</button>
+    </div>
+  </div>
+</div>
+
+<!-- Excel import preview -->
+<div id="importModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="importTitle">
+  <div class="modal-card wide">
+    <h2 id="importTitle">Import timetable from Excel — preview</h2>
+    <p class="muted">Nothing is saved until you press <strong>Import as draft</strong>. The live published timetable is never overwritten.</p>
+    <div id="importSummary"></div>
+    <div id="importWarnings"></div>
+    <div id="importIssues"></div>
+    <div id="importClasses"></div>
+    <div class="modal-actions">
+      <button id="importCancel" type="button" class="btn">Cancel</button>
+      <button id="importConfirm" type="button" class="btn primary">Import as draft</button>
+    </div>
+  </div>
+</div>
+
+<!-- Cell editor -->
+<div id="cellModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="cellTitle">
+  <div class="modal-card">
+    <h2 id="cellTitle">Lecture</h2>
+    <p id="cellWhere" class="muted"></p>
+    <label>Subject
+      <input id="cellSubject" list="subjectList" type="text" autocomplete="off" placeholder="e.g. Web Technology">
+      <datalist id="subjectList"></datalist>
+    </label>
+    <label>Teacher
+      <input id="cellTeacher" list="teacherList" type="text" autocomplete="off" placeholder="e.g. Mr. Faisal Zia">
+      <datalist id="teacherList"></datalist>
+    </label>
+    <p class="muted">Use “AI suggest teacher” to pick from teachers who taught this subject before and are free at this time.</p>
+    <div class="modal-actions">
+      <button id="cellAiBtn" type="button" class="btn">AI suggest teacher</button>
+      <button id="cellClear" type="button" class="btn danger">Clear lecture</button>
+      <button id="cellCancel" type="button" class="btn">Cancel</button>
+      <button id="cellSave" type="button" class="btn primary">Save</button>
+    </div>
+    <div id="cellAiList"></div>
+  </div>
+</div>
+
+<!-- Settings -->
+<div id="settingsModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+  <div class="modal-card wide">
+    <h2 id="settingsTitle">Timetable settings</h2>
+    <div class="settings-grid">
+      <section>
+        <h3>Workload rates</h3>
+        <label>One BS lecture <input id="setBsRate" type="number" step="0.5" min="0"></label>
+        <label>One Inter / DIT lecture <input id="setOtherRate" type="number" step="0.5" min="0"></label>
+      </section>
+      <section>
+        <h3>Lecture timings</h3>
+        <label>Season in use
+          <select id="setSeason"><option value="summer">Summer</option><option value="winter">Winter</option></select>
+        </label>
+        <label>Summer start <input id="setSummerStart" type="time"></label>
+        <label>Summer minutes per lecture <input id="setSummerMin" type="number" min="20" max="90"></label>
+        <label>Winter start <input id="setWinterStart" type="time"></label>
+        <label>Winter minutes per lecture <input id="setWinterMin" type="number" min="20" max="90"></label>
+        <label>Friday start <input id="setFridayStart" type="time"></label>
+        <label>Friday minutes per lecture <input id="setFridayMin" type="number" min="20" max="90"></label>
+      </section>
+      <section>
+        <h3>Firebase sync (optional)</h3>
+        <p class="muted">Fill in your own Firebase Project ID to sync. Leave blank to keep working offline only.</p>
+        <label>Project ID <input id="setProjectId" type="text" placeholder="e.g. my-college-timetable"></label>
+        <label>API key <input id="setApiKey" type="text" placeholder="Web API key from Firebase Console"></label>
+        <label>Auth domain <input id="setAuthDomain" type="text" placeholder="your-project-id.firebaseapp.com"></label>
+        <label>App ID <input id="setAppId" type="text" placeholder="1:…:web:…"></label>
+        <p class="muted">Super Admin: <strong>faisalzia.com@gmail.com</strong> (Google sign-in, when online).</p>
+      </section>
+    </div>
+    <div class="modal-actions">
+      <button id="settingsCancel" type="button" class="btn">Cancel</button>
+      <button id="settingsSave" type="button" class="btn primary">Save settings</button>
+    </div>
+  </div>
+</div>
+
+<footer class="statusbar">
+  <span id="statusLeft">Timetable module only</span>
+  <span id="statusRight"></span>
+</footer>
+
+<script src="firebase-sync.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
