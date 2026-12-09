@@ -1,0 +1,85 @@
+# Build the College Timetable desktop app (.exe installer) on a real
+# Windows computer in the cloud (GitHub Actions, windows-latest).
+#
+# No secrets and no Firebase credentials are used here. The app builds
+# and runs offline; Firebase sync is optional and is configured later
+# inside the app, never in this workflow.
+#
+# Triggers:
+#   - push to main  -> builds the installer
+#   - push a tag like v1.0.1 -> builds the installer AND creates a
+#     GitHub Release with the .exe files attached
+#   - Actions tab -> Run workflow -> builds on demand
+
+name: Build Windows installer
+
+# Quoted "on" — plain `on:` is read as boolean true by YAML 1.1 parsers.
+"on":
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-windows:
+    name: Build Windows .exe
+    runs-on: windows-latest
+
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        # npm ci is exact (uses package-lock.json). If it fails for any
+        # reason, fall back to a normal install so the build still runs.
+        # Git Bash is available on windows-latest, so `||` works here.
+        shell: bash
+        run: npm ci || npm install
+
+      - name: Build the Windows installer
+        # electron-builder, Windows x64, NSIS installer + portable exe.
+        # Output goes to dist/ (see package.json "build.directories.output").
+        run: npm run dist
+
+      - name: List the built files
+        shell: bash
+        run: ls -l dist/*.exe
+
+      - name: Upload the installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-installer
+          path: dist/*.exe
+          retention-days: 90
+          if-no-files-found: error
+
+  release:
+    name: Attach .exe files to a GitHub Release
+    needs: build-windows
+    # Only run this job when the push was a version tag, e.g. v1.0.1
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: windows-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Download the installer
+        uses: actions/download-artifact@v4
+        with:
+          name: windows-installer
+          path: windows-installer
+
+      - name: Create the GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: windows-installer/*.exe
+          generate_release_notes: true
